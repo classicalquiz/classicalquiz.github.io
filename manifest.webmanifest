@@ -1,0 +1,9 @@
+{
+  "name": "Guess the Classical Piece",
+  "short_name": "MusicApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#efe5cf",
+  "theme_color": "#2a1a10",
+  "icons": [{ "src": "/icon.png", "sizes": "1024x1024", "type": "image/png" }]
+}
